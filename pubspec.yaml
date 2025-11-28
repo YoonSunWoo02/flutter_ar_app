@@ -27,5 +27,6 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/models/
+    - assets/models/sphere.glb
+    - assets/images/dog.png
 
